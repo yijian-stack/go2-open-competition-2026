@@ -1,0 +1,7 @@
+{
+  "team_name": "yijian-stack",
+  "checkpoint_name": "route_aware_recovery_v1",
+  "simulator": "private_track_benchmark",
+  "innovation": "route-aware command scaling plus disturbance-recovery gating",
+  "notes": "Private leaderboard winner on local competition-style benchmark."
+}

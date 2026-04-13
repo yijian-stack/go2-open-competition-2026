@@ -1,0 +1,5 @@
+policy_name,success_rate,average_time,stability,score
+route_aware_recovery,0.9731,19.827,0.9740,0.8823
+fixed_fast,0.9524,17.875,0.9496,0.8766
+fixed_safe,0.9684,21.025,0.9633,0.8715
+route_aware,0.9591,19.827,0.9556,0.8714

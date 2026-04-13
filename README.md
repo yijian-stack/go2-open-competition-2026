@@ -23,6 +23,7 @@ The official track details say enrolled students can participate, and graduates 
 ## What this repo provides
 
 - stage-aware score models for mock local evaluation
+- a private track-style leaderboard for local ranking
 - eligibility and timeline helpers
 - an experiment card generator for disciplined submissions
 - a technical report template
@@ -52,6 +53,7 @@ python -m pip install -e .[dev]
 pytest
 python scripts/score_mock_submission.py
 python scripts/generate_report_stub.py
+python scripts/run_private_leaderboard.py
 ```
 
 ## Repo structure
@@ -59,16 +61,23 @@ python scripts/generate_report_stub.py
 - `src/go2_open_comp_2026/track.py`: official-track modeling helpers
 - `src/go2_open_comp_2026/scoring.py`: mock score functions for local ranking logic
 - `src/go2_open_comp_2026/innovation.py`: route-aware heuristics and stability bias
+- `src/go2_open_comp_2026/private_benchmark.py`: local track-style benchmark and leaderboard
 - `src/go2_open_comp_2026/submission.py`: experiment manifest generator
 - `docs/official_notes.md`: time-sensitive official summary
 - `docs/strategy.md`: how to attack the track like a serious team
 - `templates/technical_report.md`: report starter
+- `results/`: generated local leaderboard and report artifacts
 
 ## Why this is useful even if registration is closed
 
 Interviewers still like competition-oriented code because it shows deadline awareness, metric awareness, and a bias toward reproducible submission workflows.
 
+## Current artifacts
+
+- `results/private_leaderboard.md`: private ranking report on local benchmark tracks
+- `results/private_leaderboard.csv`: sortable score table
+- `results/experiment_card.json`: first submission-style manifest
+
 ## License
 
 MIT
-
